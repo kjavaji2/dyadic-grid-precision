@@ -1,0 +1,38 @@
+[
+  {
+    "counts": [
+      1,
+      0
+    ],
+    "degree_bound": 28,
+    "full_interpolation_slots_per_formula": 116,
+    "level_bits": [
+      51
+    ],
+    "level_counts": [
+      29
+    ],
+    "normalized_cost": "49/16",
+    "scalar_points_per_formula": 29,
+    "u": 1
+  },
+  {
+    "counts": [
+      1,
+      0
+    ],
+    "degree_bound": 124,
+    "full_interpolation_slots_per_formula": 3000,
+    "level_bits": [
+      136,
+      69
+    ],
+    "level_counts": [
+      88,
+      37
+    ],
+    "normalized_cost": "67/16",
+    "scalar_points_per_formula": 125,
+    "u": 2
+  }
+]

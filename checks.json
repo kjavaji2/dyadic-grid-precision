@@ -1,0 +1,74 @@
+{
+  "boundary": [
+    {
+      "determines": false,
+      "minimum_missed_degree": 1983,
+      "scale_exponent": 0,
+      "witness_counts": [
+        1408,
+        575
+      ]
+    },
+    {
+      "determines": true,
+      "interpolation_counts": [
+        1409,
+        576
+      ],
+      "minimum_missed_degree": 1985
+    }
+  ],
+  "optimum_examples": [
+    {
+      "M_power_of_two": 3,
+      "cap_millionths": 3500000,
+      "optimal_millionths": 3062500,
+      "u": 1
+    },
+    {
+      "M_power_of_two": 6,
+      "cap_millionths": 4428571,
+      "optimal_millionths": 4203125,
+      "u": 2
+    },
+    {
+      "M_power_of_two": 12,
+      "cap_millionths": 5135678,
+      "optimal_millionths": 5093391,
+      "u": 4
+    },
+    {
+      "M_power_of_two": 24,
+      "cap_millionths": 5538425,
+      "optimal_millionths": 5536825,
+      "u": 8
+    },
+    {
+      "M_power_of_two": 48,
+      "cap_millionths": 5759999,
+      "optimal_millionths": 5759996,
+      "u": 16
+    },
+    {
+      "M_power_of_two": 96,
+      "cap_millionths": 5877551,
+      "optimal_millionths": 5877551,
+      "u": 32
+    },
+    {
+      "M_power_of_two": 192,
+      "cap_millionths": 5938144,
+      "optimal_millionths": 5938144,
+      "u": 64
+    },
+    {
+      "M_power_of_two": 384,
+      "cap_millionths": 5968911,
+      "optimal_millionths": 5968911,
+      "u": 128
+    }
+  ],
+  "prior_content_identities": 11968,
+  "unequal_ball_cases": 1440,
+  "uniform_level_cases": 1110
+}

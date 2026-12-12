@@ -1,0 +1,15 @@
+Both Python output files reproduced.
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Grid
+Checking Correction
+Checking Threshold
+Checking Asymptotic
+Checking Counts
+Checking Interpolation
+Checking FiniteGrid
+'PrecisionGrid.sharp_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrecisionGrid.origin_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrecisionGrid.finite_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrecisionGrid.optimum_on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrecisionGrid.sparse_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+con-ron: accepted 14027 declarations (--verified)
